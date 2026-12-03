@@ -1,0 +1,137 @@
+
+#include<iostream>
+#include<vector>
+#include<string>
+
+using namespace std;
+
+int main(){
+
+    vector<string> networkLogs = {
+        "192.168.1.10 - SUCCESS",
+        "192.168.1.12 - FAILED",
+        "192.168.1.15 - SUCCESS",
+        "192.168.1.12 - FAILED",
+        "192.168.1.20 - SUCCESS"
+    };
+
+    int choice;
+    int success = 0;
+    int failed = 0;
+
+    cout << "====================================" << endl;
+    cout << "             NETWATCH" << endl;
+    cout << "       NETWORK MONITORING SYSTEM" << endl;
+    cout << "====================================" << endl;
+
+    do{
+
+        cout << "\n============ NETWATCH MENU ============" << endl;
+        cout << "1. View Network Logs" << endl;
+        cout << "2. Successful Connections" << endl;
+        cout << "3. Failed Connections" << endl;
+        cout << "4. Detect Suspicious Activity" << endl;
+        cout << "5. Security Report" << endl;
+        cout << "6. Exit" << endl;
+
+        cout << "\nEnter your choice: ";
+        cin >> choice;
+
+        switch(choice){
+
+            case 1:
+                cout << "\n========== NETWORK LOGS ==========" << endl;
+
+                for(int i = 0; i < networkLogs.size(); i++){
+                    cout << i+1 << ". " << networkLogs[i] << endl;
+                }
+
+                break;
+
+            case 2:
+                success = 0;
+
+                for(int i = 0; i < networkLogs.size(); i++){
+
+                    if(networkLogs[i].find("SUCCESS") != string::npos){
+                        success++;
+                    }
+                }
+
+                cout << "\nSuccessful Connections: " << success << endl;
+
+                break;
+
+            case 3:
+                failed = 0;
+
+                for(int i = 0; i < networkLogs.size(); i++){
+
+                    if(networkLogs[i].find("FAILED") != string::npos){
+                        failed++;
+                    }
+                }
+
+                cout << "\nFailed Connections: " << failed << endl;
+
+                break;
+
+            case 4:
+                cout << "\n========== SECURITY SCAN ==========" << endl;
+
+                for(int i = 0; i < networkLogs.size(); i++){
+
+                    if(networkLogs[i].find("192.168.1.12") != string::npos){
+                        cout << "Suspicious Activity Detected!" << endl;
+                        cout << "IP Address: 192.168.1.12" << endl;
+                        break;
+                    }
+                }
+
+                cout << "Scan Completed." << endl;
+
+                break;
+
+            case 5:
+                success = 0;
+                failed = 0;
+
+                for(int i = 0; i < networkLogs.size(); i++){
+
+                    if(networkLogs[i].find("SUCCESS") != string::npos){
+                        success++;
+                    }
+
+                    else if(networkLogs[i].find("FAILED") != string::npos){
+                        failed++;
+                    }
+                }
+
+                cout << "\n========== SECURITY REPORT ==========" << endl;
+                cout << "Total Network Activities: " << networkLogs.size() << endl;
+                cout << "Successful Connections: " << success << endl;
+                cout << "Failed Connections: " << failed << endl;
+
+                if(failed > 0){
+                    cout << "Network Status: WARNING" << endl;
+                }
+
+                else{
+                    cout << "Network Status: NORMAL" << endl;
+                }
+
+                break;
+
+            case 6:
+                cout << "\nExiting NETWATCH..." << endl;
+                cout << "Thank you for using NETWATCH!" << endl;
+                break;
+
+            default:
+                cout << "\nInvalid Choice! Try Again." << endl;
+        }
+
+    }while(choice != 6);
+
+    return 0;
+}
