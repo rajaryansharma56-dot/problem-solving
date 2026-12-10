@@ -1,0 +1,66 @@
+
+#include <iostream>
+#include <vector>
+using namespace std;
+
+int main()
+{
+    int n;
+    cout << "Enter number of hours: ";
+    cin >> n;
+
+    vector<int> a(n);
+
+    double sum = 0;
+
+    cout << "Enter consumption:" << endl;
+
+    for(int i = 0; i < n; i++)
+    {
+        cin >> a[i];
+        sum = sum + a[i];
+    }
+
+    double avg = sum / n;
+
+    cout << "\nAverage Consumption: " << avg << endl;
+
+    int count = 0;
+    int current = 0;
+    int longest = 0;
+
+    cout << "\nHigh Consumption Hours:" << endl;
+
+    for(int i = 0; i < n; i++)
+    {
+        if(a[i] > 1.5 * avg)
+        {
+            cout << a[i] << " ";
+            count++;
+            current++;
+
+            if(current > longest)
+            {
+                longest = current;
+            }
+        }
+        else
+        {
+            current = 0;
+        }
+    }
+
+    cout << "\n\nTotal High Consumption Hours: " << count;
+    cout << "\nLongest Consecutive Spike: " << longest;
+
+    if(count > 0)
+    {
+        cout << "\nStatus: Unusual Energy Consumption Detected!";
+    }
+    else
+    {
+        cout << "\nStatus: Normal Energy Consumption.";
+    }
+
+    return 0;
+}
