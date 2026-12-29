@@ -80,6 +80,7 @@ problem-solving/
 | [0485-max-consecutive-ones](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/0485-max-consecutive-ones) |
 | [0832-flipping-an-image](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/0832-flipping-an-image) |
 | [0977-squares-of-a-sorted-array](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/0977-squares-of-a-sorted-array) |
+| [1051-height-checker](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/1051-height-checker) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -159,11 +160,13 @@ problem-solving/
 | [0088-merge-sorted-array](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/0217-contains-duplicate) |
 | [0977-squares-of-a-sorted-array](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/0977-squares-of-a-sorted-array) |
+| [1051-height-checker](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/1051-height-checker) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Counting Sort
 |  |
 | ------- |
+| [1051-height-checker](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/1051-height-checker) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Two Pointers
 |  |
@@ -186,4 +189,8 @@ problem-solving/
 |  |
 | ------- |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
