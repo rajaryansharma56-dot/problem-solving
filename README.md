@@ -67,6 +67,7 @@ problem-solving/
 | [0001-two-sum](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/0027-remove-element) |
+| [0033-search-in-rotated-sorted-array](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/0033-search-in-rotated-sorted-array) |
 | [0053-maximum-subarray](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/0088-merge-sorted-array) |
@@ -177,6 +178,7 @@ problem-solving/
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/0033-search-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Heap (Priority Queue)
 |  |
