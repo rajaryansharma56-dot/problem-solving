@@ -98,6 +98,7 @@ problem-solving/
 | [1929-concatenation-of-array](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2164-sort-even-and-odd-indices-independently](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/2215-find-the-difference-of-two-arrays) |
 ## Divide and Conquer
 |  |
@@ -163,6 +164,7 @@ problem-solving/
 | [1051-height-checker](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/1051-height-checker) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [2164-sort-even-and-odd-indices-independently](https://github.com/rajaryansharma56-dot/problem-solving/tree/master/2164-sort-even-and-odd-indices-independently) |
 ## Counting Sort
 |  |
 | ------- |
